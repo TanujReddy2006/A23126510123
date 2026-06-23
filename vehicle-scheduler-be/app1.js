@@ -1,46 +1,4 @@
-// const express=require('express');
-// const {Logging}=require('../logging-middleware/Logging');
-// const axios=require('axios');
-// app=express();
-// app.use(express.json());
-// token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJNYXBDbGFpbXMiOnsiYXVkIjoiaHR0cDovLzIwLjI0NC41Ni4xNDQvZXZhbHVhdGlvbi1zZXJ2aWNlIiwiZW1haWwiOiJ2YWthZGF0YW51anJlZGR5LjIzLmNzZUBhbml0cy5lZHUuaW4iLCJleHAiOjE3ODIxOTgzNDEsImlhdCI6MTc4MjE5NzQ0MSwiaXNzIjoiQWZmb3JkIE1lZGljYWwgVGVjaG5vbG9naWVzIFByaXZhdGUgTGltaXRlZCIsImp0aSI6IjMxZDJiY2E5LWIxNTctNDgwNy1iMWJjLTMwNjA0NTgyZDcxYSIsImxvY2FsZSI6ImVuLUlOIiwibmFtZSI6InZha2FkYSB0YW51aiByZWRkeSIsInN1YiI6IjAzMjdhN2FlLWIwMjEtNGY1YS1iMjdlLTllODA2OThmYjdhYSJ9LCJlbWFpbCI6InZha2FkYXRhbnVqcmVkZHkuMjMuY3NlQGFuaXRzLmVkdS5pbiIsIm5hbWUiOiJ2YWthZGEgdGFudWogcmVkZHkiLCJyb2xsTm8iOiJhMjMxMjY1MTAxMjMiLCJhY2Nlc3NDb2RlIjoiTVRxeGFyIiwiY2xpZW50SUQiOiIwMzI3YTdhZS1iMDIxLTRmNWEtYjI3ZS05ZTgwNjk4ZmI3YWEiLCJjbGllbnRTZWNyZXQiOiJuWnFFWUZwY0pTWnpLVUpDIn0.qcJ13nmv3ZRS8tC4d00f36tit-R8SpnW3eHBGHE0Udo";
-// async function getmechanics(){
-// try{
-//     const mechanics=await axios.get('http://4.224.186.213/evaluation-service/depots',
-//     {headers:{
 
-//         Authorization:`Bearer ${token}`
-// }})
-// return mechanics.data
-// }catch(error){
-//     console.error(error)
-
-// }
-// }
-// mechanics=getmechanics();
-// async function getveichles(){
-// try{
-//     const veichles=await axios.get('http://4.224.186.213/evaluation-service/vehicles',
-//     {headers:{
-
-//         Authorization:`Bearer ${token}`
-// }})
-// return veichles.data
-// }catch(error){
-//     console.error(error)
-
-// }
-// }async function main() {
-//     const vehicles = await getveichles();
-
-//     console.log("Type:", typeof vehicles);
-//     console.log("Is Array:", Array.isArray(vehicles));
-
-//     vehicles.vehicles.sort((a, b) => b.impact - a.impact);
-
-//     console.log(vehicles);
-// }
-// main();
 const express = require('express');
 const axios = require('axios');
 
